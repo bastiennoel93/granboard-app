@@ -60,7 +60,7 @@ export function useCricketGameState(
     (segment: Segment) => {
       // Debounce to prevent double detection
       const now = Date.now();
-      if (now - lastDartHitRef.current < 1000) {
+      if (now - lastDartHitRef.current < 300) {
         return;
       }
       lastDartHitRef.current = now;
